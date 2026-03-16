@@ -1,0 +1,13 @@
+{
+  "name": "chat-backend",
+  "version": "1.0.0",
+  "description": "Simple Discord-like chat backend with REST + SSE and a generic proxy endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
